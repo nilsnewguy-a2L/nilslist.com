@@ -5,6 +5,7 @@
     "home_page_url": "https://nilslist.com",
     "feed_url": "https://nilslist.com/feed.json",
     "user_comment": "",
+    "icon": "https://nilslist.com/media/website/nilslist_white.png",
     "author": {
         "name": "Nils"
     },
